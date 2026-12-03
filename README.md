@@ -28,7 +28,7 @@ Validate the HTML code.
 Publish the website in the given URL.
 
 ## PROGRAM:
-
+```
 <!DOCTYPE html>
 <html lang="en">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Home</title><link rel="stylesheet" href="style.css"></head>
@@ -46,10 +46,10 @@ Publish the website in the given URL.
 </main>
 <footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>Kisothkumar E</strong></p></footer>
 </body></html>
-
+```
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-02 211233-1.png>)
 ![alt text](<Screenshot 2026-12-02 211213-1.png>)
+![alt text](<Screenshot 2026-12-02 211233-1.png>)
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
